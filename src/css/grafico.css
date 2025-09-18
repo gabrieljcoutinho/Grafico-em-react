@@ -1,0 +1,75 @@
+:root {
+    --cor-fundo-botao: #fff;
+    --cor-borda-botao: #ccc;
+    --cor-fundo-botao-ativo: #1E90FF;
+    --cor-borda-botao-ativo: #1C86EE;
+    --cor-texto-botao: #000;
+    --cor-texto-botao-ativo: #fff;
+}
+
+/* Botões */
+.chart-type-selector {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    gap: 10px;
+}
+
+.chart-buttons button {
+    background-color: var(--cor-fundo-botao);
+    border: 1px solid var(--cor-borda-botao);
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 10px 18px;
+    font-weight: 600;
+    color: var(--cor-texto-botao);
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.chart-buttons button:hover {
+    background-color: var(--cor-fundo-botao-ativo);
+    border-color: var(--cor-borda-botao-ativo);
+    color: var(--cor-texto-botao-ativo);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.chart-buttons button.active {
+    background-color: var(--cor-fundo-botao-ativo);
+    border-color: var(--cor-borda-botao-ativo);
+    color: var(--cor-texto-botao-ativo);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+/* Contêiner gráfico */
+.chart-container {
+    width: 90%;
+    max-width: 900px;
+    margin: 50px auto;
+    background-color: #252525;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* Wrapper responsivo para o gráfico */
+.chart-wrapper {
+    width: 100%;
+    min-height: 300px;
+    height: auto;
+}
+
+/* Espaçamento lateral em telas pequenas */
+@media (max-width: 600px) {
+    .chart-container {
+        width: calc(100% - 40px);
+        /* Use calc() para subtrair o padding */
+        height: 500px;
+        margin: 20px 20px;
+        /* Adiciona uma margem de 20px nas laterais */
+        padding: 15px;
+        box-sizing: border-box;
+        /* Adicione esta linha para incluir o padding na largura total */
+    }
+}
